@@ -1,0 +1,20 @@
+{
+  "classes": [
+    "AAAAA",
+    "AHMED",
+    "HASSAN",
+    "HELP",
+    "MMM",
+    "OK"
+  ],
+  "features": [
+    "Thumb",
+    "Index",
+    "Middle",
+    "Ring",
+    "Pinky"
+  ],
+  "train_rows": 7,
+  "loo_accuracy": 0.0,
+  "saved_at": "2026-11-29 18:23:49"
+}

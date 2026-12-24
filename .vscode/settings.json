@@ -1,0 +1,26 @@
+{
+  "python.defaultInterpreterPath": "D:\\GloveAI\\.venv\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.typeCheckingMode": "off",
+  "python.analysis.extraPaths": [
+    "D:\\GloveAI"
+  ],
+  "python.analysis.exclude": [
+    ".venv/**"
+  ],
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "files.watcherExclude": {
+    "**/.venv/**": true
+  },
+  "search.exclude": {
+    "**/.venv": true
+  },
+  "terminal.integrated.cwd": "D:\\GloveAI",
+  "terminal.integrated.env.windows": {
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONUTF8": "1"
+  },
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}

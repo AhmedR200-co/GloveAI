@@ -1,0 +1,96 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "\u25b6  Audit dataset",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\glove.py",
+      "args": [
+        "audit"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "noDebug": true
+    },
+    {
+      "name": "\u25b6  Collect samples",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\glove.py",
+      "args": [
+        "collect"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "noDebug": true
+    },
+    {
+      "name": "\u25b6  Train + evaluate",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\glove.py",
+      "args": [
+        "train"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "noDebug": true
+    },
+    {
+      "name": "\u25b6  Live - simulate recorded gestures",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\glove.py",
+      "args": [
+        "live",
+        "--simulate"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "noDebug": true
+    },
+    {
+      "name": "\ud83d\udd0c Live - Arduino (edit COM port in args)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\glove.py",
+      "args": [
+        "live",
+        "--port",
+        "COM5",
+        "--baud",
+        "9600"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "noDebug": true
+    },
+    {
+      "name": "\ud83d\udd0d Debug train (breakpoints)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\glove.py",
+      "args": [
+        "train"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "\ud83d\udcc4 Debug the file I have open",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    }
+  ]
+}

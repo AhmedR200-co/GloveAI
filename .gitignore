@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local datasets (large / regenerated)
+datasets/
+
+# OS / editor noise
+Thumbs.db
+desktop.ini

@@ -1,0 +1,79 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "cwd": "D:\\GloveAI",
+    "env": {
+      "PYTHONIOENCODING": "utf-8"
+    }
+  },
+  "tasks": [
+    {
+      "label": "audit",
+      "detail": "dataset quality report",
+      "type": "shell",
+      "command": "D:\\GloveAI\\.venv\\Scripts\\python.exe glove.py audit",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "train",
+      "type": "shell",
+      "command": "D:\\GloveAI\\.venv\\Scripts\\python.exe glove.py train",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    },
+    {
+      "label": "collect",
+      "detail": "record new sensor samples",
+      "type": "shell",
+      "command": "D:\\GloveAI\\.venv\\Scripts\\python.exe glove.py collect",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "live - simulate",
+      "type": "shell",
+      "command": "D:\\GloveAI\\.venv\\Scripts\\python.exe glove.py live --simulate",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "live - arduino COM5",
+      "type": "shell",
+      "command": "D:\\GloveAI\\.venv\\Scripts\\python.exe glove.py live --port COM5",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    },
+    {
+      "label": "open - dataset",
+      "type": "shell",
+      "command": "explorer.exe D:\\GloveAI\\datasets",
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "silent",
+        "panel": "silent"
+      }
+    }
+  ]
+}
